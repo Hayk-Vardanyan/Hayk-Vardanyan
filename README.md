@@ -4,7 +4,7 @@
 
 Currently a Junior QA Engineer at **EPAM Systems**. Previously a developer at **SoftConstruct** and **M-One**, and co-founder of **Frisson Events**. Based in Yerevan, Armenia · open to remote roles with international teams.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hayk--vardanyan--flutter-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hayk-vardanyan-flutter/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hayk--vardanyan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hayk-vardanyan/)
 [![Email](https://img.shields.io/badge/Email-haykvardanyan29.10%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:haykvardanyan29.10@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-%40httpsHayko-26A5E4?logo=telegram&logoColor=white)](https://t.me/httpsHayko)
 
