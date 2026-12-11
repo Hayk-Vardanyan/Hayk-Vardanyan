@@ -1,80 +1,73 @@
 # Hi, I'm Hayk 👋
 
-**QA Engineer focused on mobile testing (Android, iOS)**, with a software engineering background: 3+ years as a Flutter developer, including FinTech features and a production app with **300K+ users**.
+### Flutter Developer | Mobile Software Engineer | 5+ Years of Experience
 
-Currently a Junior QA Engineer at **EPAM Systems**. Previously a developer at **SoftConstruct** and **M-One**, and co-founder of **Frisson Events**. Based in Yerevan, Armenia · open to remote roles with international teams.
+I'm a software engineer based in Yerevan, Armenia, specializing in building scalable, high-performance mobile applications with **Flutter & Dart**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hayk--vardanyan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hayk-vardanyan/)
-[![Email](https://img.shields.io/badge/Email-haykvardanyan29.10%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:haykvardanyan29.10@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-%40httpsHayko-26A5E4?logo=telegram&logoColor=white)](https://t.me/httpsHayko)
+I've worked on production applications across **HealthTech, FinTech, fitness, and consumer platforms**, including products serving **300K+ users**.
 
----
+I enjoy designing clean architectures, solving challenging engineering problems, and taking products from initial concept to production release.
 
-### 🧪 What I work with
+### 🛠️ Tech Stack
 
-| Area | Tools |
+| Area | Technologies |
 |---|---|
-| **Mobile testing** | Android, iOS, real devices, TestFlight, Google Play Console |
-| **Test types** | Functional, regression, smoke, sanity, exploratory, UI / layout, localization |
-| **Test design & docs** | Test design techniques, test cases, checklists, test documentation |
-| **Defect localization** | Jira, Android Logcat, adb, Xcode Console, browser DevTools |
-| **API testing** | Postman, REST, JSON, HTTP, WebSockets |
-| **Automation** | Python, pytest, automated API tests, Flutter widget tests, Bash, Git |
-| **AI-assisted testing** | AI tools for drafting test cases, log and defect analysis, and writing test code |
-| **Delivery** | CI/CD with GitHub Actions & GitLab CI |
-| **Mobile development** | Flutter, Dart, Firebase, Clean Architecture, Bloc / Cubit, Riverpod, Provider, MobX |
-| **FinTech (as a developer)** | Payments and transactions, crypto tokens and wallets, authentication and KYC |
-| **Monetization** | In-app purchases & subscriptions (iOS / Android), Stripe, Apple Pay, Google Pay |
+| **Mobile Development** | Flutter, Dart, iOS, Android |
+| **State Management** | BLoC, Cubit, Riverpod, Provider |
+| **Architecture** | Clean Architecture, SOLID, MVVM, Dependency Injection |
+| **Backend & APIs** | REST API, Dio, WebSockets, Node.js, NestJS, TypeScript |
+| **Databases & Cloud** | PostgreSQL, Firebase, Firestore |
+| **Payments** | In-App Purchases, Subscriptions, Stripe, RevenueCat |
+| **Testing & DevOps** | Unit & Widget Testing, Git, CI/CD, GitHub Actions |
+| **AI Development Tools** | Claude Code, Cursor, GitHub Copilot, ChatGPT |
 
-My QA automation at work is in private company repositories, so it isn't shown here.
+### 🚀 Featured Projects
 
----
+**🏥 YoHealth — HealthTech**
 
-### 📱 Production apps I've worked on
+Production mobile application with **300K+ users**.
 
-Most of my development work lives in private company repositories. These are the shipped apps, built with the teams I was part of.
+- Flutter development and scalable application architecture
+- API integrations, state management, and reusable UI components
+- Production maintenance and performance optimization
 
-| App | What it is | My context |
-|---|---|---|
-| [**YoHealth**](https://apps.apple.com/am/app/yohealth/id6502822513) | Crypto-fitness ecosystem: step tracking with token rewards, shop, video, reels · **300K+ users** | SoftConstruct |
-| [**Reformly**](https://apps.apple.com/am/app/reformly/id6748001476) | Pilates & fitness app with video streaming and subscriptions | Freelance |
-| [**Frisson Events**](https://apps.apple.com/am/app/frisson-events/id6698850035) | Event ticketing app with a fully custom design system | Co-founder |
-| [**HiLife**](https://apps.apple.com/am/app/hi-life-studio/id6473839454) | Fitness studio app with a custom video player, AirPlay & Chromecast | M-One |
-| [**HR Drone**](https://apps.apple.com/am/app/hr-drone/id6443794813) | Anonymous job platform with real-time chat, file uploads and polls | M-One |
-| **JitMeal** | Food delivery ecosystem with separate customer and courier apps | M-One |
+**💪 Reformly — Fitness Platform**
 
----
+Cross-platform fitness application with subscriptions and multimedia functionality.
 
-### 📌 On GitHub
+- Native In-App Purchases and subscription flows
+- Video streaming, AirPlay and Chromecast integrations
+- Firebase authentication and backend integrations
 
-- [**mone-notes-challenge**](https://github.com/Hayk-Vardanyan/mone-notes-challenge): offline Flutter notes app with 27 widget tests covering screen widths, text scales and content states. Its README also lists the app's known gaps and untested areas.
-- ✍️ [Streams and Futures in Dart](https://medium.com/@haykvardanyan/streams-and-futures-in-dart-e8be53f9a93e): article on Medium.
+**🎟️ Frisson Events — Event Platform**
 
-<details>
-<summary><b>🧪 Flutter side projects (2023)</b></summary>
-<br>
+Co-founded and helped build an event-ticketing application from scratch.
 
-Small side projects I built in 2023 to try out state management approaches and app structure outside of work. Kept public for reference and archived. My production work is in private company repositories.
+- Mobile architecture and end-to-end Flutter development
+- API integrations and core product features
+- Product ownership and production delivery
 
-- **State management & structure:** [App boilerplate (MobX, flavors)](https://github.com/Hayk-Vardanyan/alpha) · [Shop app (Provider)](https://github.com/Hayk-Vardanyan/shop-app) · [Coffee app (Firebase)](https://github.com/Hayk-Vardanyan/coffee-app)
-- **Auth flows:** [Authentication app](https://github.com/Hayk-Vardanyan/authentication_app_flutter) · [Authentication app (earlier version)](https://github.com/Hayk-Vardanyan/authentication_app)
-- **Small apps:** [To-do (MobX)](https://github.com/Hayk-Vardanyan/to_do_app_flutter) · [To-do (bottom sheets)](https://github.com/Hayk-Vardanyan/TO_DO_FLUTTER) · [First to-do](https://github.com/Hayk-Vardanyan/to_do) · [Calculator](https://github.com/Hayk-Vardanyan/calculator)
+**🤖 HRDrone — AI-Powered HR Assistant**
 
-</details>
+AI-driven application designed to improve HR workflows.
 
-<details>
-<summary><b>📚 C++ coursework (2021–2022)</b></summary>
-<br>
+- Flutter application development
+- AI service and backend API integrations
+- Interactive user experiences and asynchronous state management
 
-Alongside my early work as a developer, I studied computer architecture and advanced C++ at PicsArt Academy. These repositories are learning exercises from that period, kept public for reference and archived. They don't represent my current professional work.
+### 💡 Engineering Interests
 
-- **Data structures:** [Vector](https://github.com/Hayk-Vardanyan/Vector-implementation) · [String](https://github.com/Hayk-Vardanyan/String-Implementation-) · [Forward list](https://github.com/Hayk-Vardanyan/Forward_list-implementation) · [Frankenstein list](https://github.com/Hayk-Vardanyan/Frankenstein_List) · [Bitset](https://github.com/Hayk-Vardanyan/BITSET) · [Binary search tree](https://github.com/Hayk-Vardanyan/BinarySearchTreeImplementation)
-- **Systems & interpreters:** [CPU simulator](https://github.com/Hayk-Vardanyan/CPU) · [Toy compiler](https://github.com/Hayk-Vardanyan/C_Compiler) · [Interpreter](https://github.com/Hayk-Vardanyan/interpretator) · [Interpreter (OOP)](https://github.com/Hayk-Vardanyan/Interpretator-with-classes)
-- **Algorithms & ciphers:** [Project Euler](https://github.com/Hayk-Vardanyan/Project-Euler) · [Cracking the Coding Interview](https://github.com/Hayk-Vardanyan/CrackingInterview) · [Practice problems](https://github.com/Hayk-Vardanyan/amrapndox) · [Enigma](https://github.com/Hayk-Vardanyan/Enigma) · [Caesar cipher](https://github.com/Hayk-Vardanyan/CaesaerCoder)
-- **Console games & OOP:** [Chess](https://github.com/Hayk-Vardanyan/CHESS) · [Snake](https://github.com/Hayk-Vardanyan/SnakeGame) · [Tic-tac-toe](https://github.com/Hayk-Vardanyan/GAME-XO) · [Contact book](https://github.com/Hayk-Vardanyan/Contact-Creater) · [OOP homework](https://github.com/Hayk-Vardanyan/Homework) · [Class exercises](https://github.com/Hayk-Vardanyan/Class-Gorcnakanner)
+- Scalable mobile architecture and performance optimization
+- Cross-platform and native mobile integrations
+- AI-assisted and agentic software development
+- Backend development with Node.js and TypeScript
+- Building and shipping products from MVP to production
 
-</details>
+### 🤝 Let's Connect
 
----
+I'm open to collaborating on interesting products and exploring international software engineering opportunities.
 
-<sub>🎓 Bachelor's Degree in Information Technologies, National Polytechnic University of Armenia (2022 – Present) · Computer Architecture & Advanced C++, PicsArt Academy · 🌐 English (C1), Armenian & Russian (native)</sub>
+📍 Yerevan, Armenia  
+📧 **haykvardanyan29.10@gmail.com**
+
+**Always interested in building something meaningful.**
